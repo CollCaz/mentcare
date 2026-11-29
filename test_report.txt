@@ -1,0 +1,6 @@
+=== RUN   TestValidateEmail
+    email_test.go:25: validateEmail("user@example.com") = false, expected true
+--- FAIL: TestValidateEmail (0.00s)
+FAIL
+FAIL	mentcare	0.002s
+FAIL
